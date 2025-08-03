@@ -1,0 +1,265 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Page5">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="800dp"
+        android:layout_margin="5dp"
+        android:backgroundTint="@color/bg"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="768dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/uptadeEvaluation"
+                    android:layout_width="match_parent"
+                    android:layout_height="81dp"
+                    android:background="@color/text"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/textViewUptadeEvaluation"
+                    android:textAlignment="center"
+                    android:textAllCaps="true"
+                    android:textColor="#FFFFFF"
+                    android:textSize="42dp"
+                    tools:ignore="TextContrastCheck,TextSizeCheck" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="659dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="20dp"
+                    app:cardCornerRadius="20dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="match_parent"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/margin3"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content" />
+
+                        <com.google.android.material.textfield.TextInputLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent"
+                            android:hint="@string/nomHint">
+
+                            <com.google.android.material.textfield.TextInputLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent">
+
+                                <com.google.android.material.textfield.TextInputLayout
+                                    android:layout_width="match_parent"
+                                    android:layout_height="match_parent">
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:orientation="vertical"
+                                        android:background="@drawable/spinner_border"
+                                        android:layout_marginTop="15dp"
+                                        android:layout_marginRight="20dp"
+                                        android:layout_marginLeft="20dp"
+                                        android:layout_marginBottom="5dp"
+                                        tools:ignore="TooDeepLayout">
+
+                                        <TextView
+                                            android:id="@+id/service11"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="71dp"
+                                            android:layout_marginLeft="25dp"
+                                            android:layout_marginTop="15dp"
+                                            android:layout_marginRight="25dp"
+                                            android:fontFamily="monospace"
+                                            android:text="@string/item11"
+                                            android:textColor="@color/text"
+                                            android:textSize="20dp"
+                                            tools:ignore="TextContrastCheck" />
+
+                                        <Spinner
+                                            android:id="@+id/rating11"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginLeft="30dp"
+                                            android:layout_marginRight="30dp"
+                                            android:minHeight="48dp" />
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="wrap_content"
+                                        android:background="@drawable/spinner_border"
+                                        android:layout_marginTop="15dp"
+                                        android:layout_marginRight="20dp"
+                                        android:layout_marginLeft="20dp"
+                                        android:layout_marginBottom="5dp"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:id="@+id/service22"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="40dp"
+                                            android:layout_marginLeft="25dp"
+                                            android:layout_marginTop="25dp"
+                                            android:layout_marginRight="25dp"
+                                            android:fontFamily="monospace"
+                                            android:text="@string/item22"
+                                            android:textColor="@color/text"
+                                            android:textSize="20sp"
+                                            tools:ignore="TextContrastCheck" />
+
+                                        <Spinner
+                                            android:id="@+id/rating22"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginLeft="30dp"
+                                            android:layout_marginRight="30dp"
+                                            android:minHeight="48dp" />
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="101dp"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:id="@+id/margin5"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="5dp" />
+
+                                        <com.google.android.material.textfield.TextInputLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="match_parent"
+                                            android:hint="@string/newprix"
+                                            app:startIconDrawable="@drawable/baseline_currency_pound_24">
+
+                                            <com.google.android.material.textfield.TextInputEditText
+                                                android:id="@+id/avg1"
+                                                android:layout_width="match_parent"
+                                                android:layout_height="66dp"
+                                                android:layout_marginLeft="20dp"
+                                                android:layout_marginRight="20dp"
+                                                android:ems="10"
+                                                android:fontFamily="monospace"
+                                                android:inputType="number|numberDecimal"
+                                                android:textSize="20sp"
+                                                tools:ignore="Autofill,TextContrastCheck" />
+                                        </com.google.android.material.textfield.TextInputLayout>
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="118dp"
+                                        android:orientation="vertical">
+
+                                        <TextView
+                                            android:id="@+id/text1"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:layout_marginLeft="25dp"
+                                            android:layout_marginTop="5dp"
+                                            android:layout_marginRight="25dp"
+                                            android:layout_marginBottom="8dp"
+                                            android:fontFamily="monospace"
+                                            android:text="@string/rating1"
+                                            android:textAppearance="@style/TextAppearance.AppCompat.Body1"
+                                            android:textSize="24sp"
+                                            tools:ignore="HardcodedText,TextSizeCheck" />
+
+                                        <LinearLayout
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:orientation="horizontal">
+
+                                            <TextView
+                                                android:id="@+id/margin8"
+                                                android:layout_width="70dp"
+                                                android:layout_height="wrap_content"
+                                                tools:ignore="InefficientWeight" />
+
+                                            <RatingBar
+                                                android:id="@+id/rating33"
+                                                android:layout_width="wrap_content"
+                                                android:layout_height="wrap_content"
+                                                android:minHeight="48dp"
+                                                android:numStars="5"
+                                                android:progressTint="#FFEB3B"
+                                                android:stepSize="0.5"
+                                                android:textAlignment="center"
+                                                tools:ignore="SpeakableTextPresentCheck,TextFields" />
+
+                                            <TextView
+                                                android:id="@+id/textView"
+                                                android:layout_width="60dp"
+                                                android:layout_height="wrap_content"
+                                                android:fontFamily="monospace"
+                                                android:textSize="34sp"
+                                                tools:ignore="HardcodedText" />
+                                        </LinearLayout>
+                                    </LinearLayout>
+
+                                    <LinearLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="124dp"
+                                        android:layout_margin="20dp"
+                                        android:orientation="vertical"
+                                        tools:ignore="ExtraText"><![CDATA[
+
+                                        android:layout_height=240dp"
+                                        android:layout_margin="20dp"
+                                        android:orientation="vertical">
+                                        ]]>
+                                        <Button
+                                            android:id="@+id/maj_1"
+                                            android:layout_width="match_parent"
+                                            android:layout_height="wrap_content"
+                                            android:backgroundTint="@color/text"
+                                            android:fontFamily="monospace"
+                                            android:text="Apply"
+                                            android:textSize="24sp"
+                                            app:cornerRadius="10dp"
+                                            tools:ignore="DuplicateIds,TextContrastCheck" />
+
+                                    </LinearLayout>
+                                </com.google.android.material.textfield.TextInputLayout>
+                            </com.google.android.material.textfield.TextInputLayout>
+                        </com.google.android.material.textfield.TextInputLayout>
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/license"
+                android:layout_width="match_parent"
+                android:layout_height="34dp"
+                android:background="@color/text"
+                android:fontFamily="monospace"
+                android:text="@string/textViewLicense"
+                android:textAlignment="center"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                tools:ignore="TextContrastCheck,TextSizeCheck" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>

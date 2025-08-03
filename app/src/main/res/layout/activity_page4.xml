@@ -1,0 +1,272 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".Page4">
+
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="800dp"
+        android:layout_margin="5dp"
+        android:backgroundTint="@color/bg"
+        app:cardCornerRadius="16dp"
+        app:cardElevation="12dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="768dp"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/modifications"
+                    android:layout_width="match_parent"
+                    android:layout_height="81dp"
+                    android:background="@color/text"
+                    android:fontFamily="sans-serif-medium"
+                    android:text="@string/textViewModifications"
+                    android:textAlignment="center"
+                    android:textAllCaps="true"
+                    android:textColor="#FFFFFF"
+                    android:textSize="42dp"
+                    tools:ignore="SpUsage,TextContrastCheck,TextSizeCheck" />
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="100dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="10dp
+                    "
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="10dp"
+                    app:cardCornerRadius="20dp">
+
+                    <TextView
+                        android:id="@+id/guide"
+                        android:layout_width="match_parent"
+                        android:layout_height="111dp"
+                        android:layout_margin="10dp"
+                        android:fontFamily="monospace"
+                        android:text="@string/Guide"
+                        android:textSize="18dp"
+                        tools:ignore="SpUsage,TextSizeCheck" />
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="322dp"
+                    android:layout_marginLeft="5dp"
+                    android:layout_marginTop="10dp"
+                    android:layout_marginRight="5dp"
+                    android:layout_marginBottom="20dp"
+                    app:cardCornerRadius="20dp">
+
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="355dp"
+                        android:orientation="vertical">
+
+                        <TextView
+                            android:id="@+id/margin3"
+                            android:layout_width="match_parent"
+                            android:layout_height="31dp" />
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="10dp"
+                            android:layout_marginLeft="20dp"
+                            android:orientation="horizontal"
+                            tools:ignore="RtlHardcoded,UselessParent">
+
+                            <TextView
+                                style="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="monospace"
+                                android:text="Address :"
+                                android:textColor="@color/text"
+                                android:textSize="24dp"
+                                tools:ignore="HardcodedText,SpUsage,TextContrastCheck,TextSizeCheck" />
+
+                            <TextView
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginLeft="5dp"
+                                android:fontFamily="monospace"
+                                android:text="Mateur"
+                                android:textColor="?android:textColorPrimary"
+                                android:textSize="24dp"
+                                tools:ignore="ExtraText,HardcodedText,RtlHardcoded,SpUsage,TextSizeCheck" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="5dp"
+                            android:layout_marginLeft="20dp"
+                            android:orientation="vertical"
+                            tools:ignore="RtlHardcoded,UselessParent">
+
+                            <TextView
+                                style="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="monospace"
+                                android:text="Service Quality :"
+                                android:textColor="@color/text"
+                                android:textSize="24dp"
+                                tools:ignore="HardcodedText,SpUsage,TextContrastCheck,TextSizeCheck" />
+
+                            <TextView
+                                android:id="@+id/qualiteService"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="monospace"
+                                android:layout_marginTop="10dp"
+                                android:text=""
+                                android:textColor="?android:textColorPrimary"
+                                android:textSize="24dp"
+                                tools:ignore="ExtraText,RtlHardcoded,SpUsage" />
+
+                        </LinearLayout>
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginBottom="5dp"
+                            android:layout_marginLeft="20dp"
+                            android:orientation="vertical"
+                            tools:ignore="RtlHardcoded,UselessParent">
+
+                            <TextView
+                                style="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="monospace"
+                                android:text="Meal quality :"
+                                android:textColor="@color/text"
+                                android:textSize="24dp"
+                                tools:ignore="HardcodedText,SpUsage,TextContrastCheck,TextSizeCheck" />
+
+                            <TextView
+                                android:id="@+id/qualitePlats"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:layout_marginTop="10dp"
+                                android:fontFamily="monospace"
+                                android:text=""
+                                android:textColor="?android:textColorPrimary"
+                                android:textSize="24dp"
+                                tools:ignore="ExtraText,RtlHardcoded,SpUsage" />
+
+                        </LinearLayout>
+
+                        <LinearLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:layout_marginLeft="20dp"
+                            android:layout_marginBottom="5dp"
+                            android:orientation="horizontal"
+                            tools:ignore="RtlHardcoded,UselessParent">
+
+                            <TextView
+                                style="bold"
+                                android:layout_width="wrap_content"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="monospace"
+                                android:text="Average price :"
+                                android:textColor="@color/text"
+                                android:textSize="24dp"
+                                tools:ignore="HardcodedText,SpUsage,TextContrastCheck,TextSizeCheck" />
+
+                            <TextView
+                                android:id="@+id/prixMoyen"
+                                android:layout_width="match_parent"
+                                android:layout_height="wrap_content"
+                                android:fontFamily="monospace"
+                                android:text=""
+                                android:textColor="?android:textColorPrimary"
+                                android:textSize="24dp"
+                                tools:ignore="ExtraText,RtlHardcoded,SpUsage" />
+
+                        </LinearLayout>
+
+                    </LinearLayout>
+
+                </androidx.cardview.widget.CardView>
+
+                <androidx.cardview.widget.CardView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+
+                    app:cardCornerRadius="20dp" >
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_margin="20dp"
+                        android:orientation="vertical">
+
+                        <Button
+                            android:id="@+id/maj"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="@color/text"
+                            android:fontFamily="monospace"
+                            android:text="@string/button5"
+                            android:textSize="24sp"
+                            app:cornerRadius="10dp"
+                            tools:ignore="DuplicateIds,TextContrastCheck" />
+
+                        <Button
+                            android:id="@+id/del"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="@color/text"
+                            android:fontFamily="monospace"
+                            android:text="@string/button6"
+                            android:textSize="24sp"
+                            app:cornerRadius="10dp"
+                            tools:ignore="DuplicateIds,TextContrastCheck" />
+
+                        <Button
+                            android:id="@+id/back"
+                            android:layout_width="match_parent"
+                            android:layout_height="wrap_content"
+                            android:backgroundTint="@color/text"
+                            android:fontFamily="monospace"
+                            android:text="@string/button4"
+                            android:textSize="24sp"
+                            app:cornerRadius="10dp"
+                            tools:ignore="DuplicateIds,TextContrastCheck" />
+                    </LinearLayout>
+                </androidx.cardview.widget.CardView>
+
+
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/license"
+                android:layout_width="match_parent"
+                android:layout_height="34dp"
+                android:background="@color/text"
+                android:fontFamily="monospace"
+                android:text="@string/textViewLicense"
+                android:textAlignment="center"
+                android:textColor="#FFFFFF"
+                android:textSize="18sp"
+                tools:ignore="TextContrastCheck,TextSizeCheck" />
+        </LinearLayout>
+    </androidx.cardview.widget.CardView>
+
+</LinearLayout>
